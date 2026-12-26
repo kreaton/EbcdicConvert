@@ -1,0 +1,10 @@
+KUNDELISTE - MÆLKEPRODUCENTER                      26.12.2026
+=============================================================
+KUNDENR  NAVN                      BY              BELØB DKK
+0001001  Søren Østergård           Ærøskøbing       12.345,67
+0001002  Åse Kjær-Sørensen         Aabenraa             89,50
+0001003  René Müller & Søn A/S     Tønder            1.004,00
+0001004  Ærlig Øl og Å ApS         Ålborg           99.999,99
+
+"Rødgrød med fløde", sagde høns & æsler på åen.
+Tegn: @ # $ % { } [ ] \ | ~ ^ ` ! ? § ½ £ ¤ < > ' " = + * / _
