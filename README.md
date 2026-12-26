@@ -2,6 +2,14 @@
 
 Converts files between EBCDIC and UTF-8, using the code pages that ship with .NET.
 
+## Download
+
+Get `EbcdicConvert-<version>-win-x64.zip` from the
+[latest release](https://github.com/kreaton/EbcdicConvert/releases/latest) and unpack it anywhere.
+`ebcdic.exe` is a single file and does not need .NET installed.
+
+## Use
+
 ```
 ebcdic decode input.ebc output.txt          EBCDIC to UTF-8
 ebcdic encode input.txt output.ebc          UTF-8 to EBCDIC
@@ -27,6 +35,11 @@ split into fields first.
 `danish-277-fb80.ebc` (80-byte records) were made from it with GNU iconv, not with this program,
 so they are an independent check.
 
+## Build
+
+`dotnet publish EbcdicConvert.csproj -c Release -r win-x64` makes the single exe. It needs the .NET 11 SDK and the
+Visual Studio C++ build tools.
+
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Components built into the exe: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

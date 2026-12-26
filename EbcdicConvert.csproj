@@ -8,6 +8,8 @@
     <AssemblyName>ebcdic</AssemblyName>
     <RootNamespace>EbcdicConvert</RootNamespace>
     <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- dotnet publish -r win-x64 gives one native exe that needs no .NET installed. -->
+    <PublishAot>true</PublishAot>
     <Version>1.0.0</Version>
     <Authors>Per Hejndorf</Authors>
   </PropertyGroup>
